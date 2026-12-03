@@ -1,0 +1,57 @@
+@import url("style.css");
+
+
+/* .header {
+    margin-bottom: 12px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    padding: 1em;
+} */
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.card{
+    position: relative;
+    height: max-content;
+    background-color: var(--bg);
+    border-radius: 8px;
+    padding: 0.5em;
+    box-shadow: 5px 5px 10px rgba(51, 50, 50, 0.2);
+    z-index: 1;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.heart-icon{
+    position: absolute;
+    font-size: 3rem;
+    right:10px;
+    color: var(--card);
+}
+.heart-icon:hover{
+    color: var(--primary);
+    cursor: pointer;
+    transform: translateY(-5px);
+    transition: background-color 0.3s ease, transform 0.2s ease-out;
+}
+.button{
+    display: block;
+    margin-inline: auto;
+    box-shadow: none;
+    background-color: var(--accent);
+}
+@media (min-width: 720px) {
+    .cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 50px;
+    }
+}
